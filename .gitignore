@@ -1,0 +1,8 @@
+build/
+_deps/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+bin/
+.DS_Store
